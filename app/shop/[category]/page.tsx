@@ -27,7 +27,7 @@ export default async function PLPPage({ params }: { params: Promise<{ category: 
 
       <div className="px-6 lg:px-12 pt-12 pb-32">
         {/* Section header */}
-        <div className="flex items-end justify-between mb-16 border-b border-concrete-light pb-6">
+        <div className="flex items-end justify-between mb-16 border-b border-concrete-light pb-6 pt-12">
           <div>
             <p className="font-inter text-xs text-acid-green tracking-widest uppercase font-bold mb-2">
               The Vault

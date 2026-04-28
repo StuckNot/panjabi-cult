@@ -23,7 +23,7 @@ function buildWhatsAppMessage(
     (i) => `• ${i.title} | Size: ${i.size} | Qty: ${i.quantity} | ₹${(i.price * i.quantity).toLocaleString("en-IN")} | SKU: ${i.sku}`
   );
   const message = [
-    "🖤 PANJABI CULT — NEW ORDER",
+    "PANJABI CULT — NEW ORDER",
     "",
     `Customer: ${customer.name}`,
     `Phone: ${customer.phone}`,
@@ -115,7 +115,7 @@ export function CartDrawer() {
     try {
       const stored = localStorage.getItem(CUSTOMER_STORAGE_KEY);
       if (stored) setCustomer(JSON.parse(stored));
-    } catch {}
+    } catch { }
   }, []);
 
   function saveCustomer(details: CustomerDetails) {
